@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@theme {
+  --breakpoint-smm: 360px;
+  --breakpoint-mdm: 414px;
+  --breakpoint-lgm: 480px;
+  --breakpoint-tab: 768px;
+  --breakpoint-lap: 1024px;
+  --breakpoint-llap: 1280px;
+  --breakpoint-desk: 1440px;
+}
+
+html,
+body {
+  overflow-x: hidden;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
